@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="36" fill="#b91c1c"/>
+  <rect x="18" y="18" width="156" height="156" rx="24" fill="none" stroke="#fef3c7" stroke-width="4"/>
+  <text x="96" y="112" text-anchor="middle" font-family="'Hiragino Mincho ProN', 'Yu Mincho', serif" font-size="82" font-weight="bold" fill="#fef3c7">賀</text>
+  <text x="96" y="148" text-anchor="middle" font-family="'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif" font-size="20" font-weight="bold" fill="#fde68a">年賀状</text>
+</svg>
